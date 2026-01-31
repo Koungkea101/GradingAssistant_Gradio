@@ -774,4 +774,9 @@ with gr.Blocks(title="Grader AI", theme=theme, css=css) as demo:
         outputs=[upload_view, result_view, q_input, a_input, name_input]
     )
 
-demo.launch()
+demo.launch(
+    server_name="0.0.0.0",
+    server_port=7860,
+    theme=theme,
+    css=css
+)
